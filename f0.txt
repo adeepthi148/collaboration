@@ -1,4 +1,8 @@
 line4
 DeepthiA
+<<<<<<< HEAD
 
+=======
+Deepthi line5
+>>>>>>> 251ad763f6f8531005025044f2cd66d2fd9ff273
 
